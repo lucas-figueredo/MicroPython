@@ -3,6 +3,7 @@ from time import sleep
 
 led, estado = Pin(2,Pin.OUT), 0
 led.off()
+
 while True:
     try:
         valor = int(input("Digite [1] ou [0] para ligar/desligar o led : "))
